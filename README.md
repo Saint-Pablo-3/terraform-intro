@@ -37,3 +37,12 @@ keep_locally = false.
 
 ![4](./images/task-2-1.png)
 ![5](./images/task-2-2.png)
+
+Задание 3\*
+
+Установите opentofu(fork terraform с лицензией Mozilla Public License, version 2.0) любой версии
+Попробуйте выполнить тот же код с помощью tofu apply, а не terraform apply.
+
+Ответ:
+
+![6](./images/task-3-1.png)
